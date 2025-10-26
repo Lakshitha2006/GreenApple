@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Media Tags</title>
+</head>
+<body>
+    <h1>Media Tags</h1>
+    <h3>1.Image Tag</h3>
+    <h3>2.Audio Tag</h3>
+    <h3>3.Video Tag</h3>
+    <h3>4.IFrame Tag</h3>
+    <h3>5.Embeded Tag</h3>
+    <!-- this is a image tag -->
+    <h1>1.Image Tag</h1>
+    <p>Attributes ---> src,alt, width,height.<br>It is an INLINE element</p>
+    <img src="./img/bamboo.png" alt="This is a Bamboo Forest" width="490px" height="290px"><br>
+
+    <!-- this is audio tag -->
+     <h1>2.Audio Tag</h1>
+     <p>Attributes --->controls ,loop ,autoplay ,muted,etc. <br>This is INLINE element</p>
+     <audio controls loop muted>
+        <source src="./audio/hello_bgm.mp3" type="audio/mp3">
+     </audio>
+     <!-- this is video tag -->
+      <h1>3.Video Tag</h1>
+      <p>Attributes ---> controls ,loop ,autoplay ,muted,etc. </p>
+      <p>This is INLINE Element</p>
+      <video controls loop muted width="490px" height="290px">
+        <source src="./video/forest.mp4" type="video/mp4">
+      </video>
+
+      <!-- This is IFrame Tag -->
+       <h1>4.IFrame Tag</h1>
+       <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15663.595615642123!2d79.57446739559009!3d11.04620602590903!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a5525bfcc24816d%3A0x321150efb1299e61!2sTherazendur%2C%20Tamil%20Nadu%20609808!5e0!3m2!1sen!2sin!4v1761408565325!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></body>
+      
+      <h3>This is Poster Attribute</h3>
+      <video controls poster="./img/posterimg.png">
+            <source src="./video/forest.mp4" type="video/mp4">
+      </video>
+</html>
